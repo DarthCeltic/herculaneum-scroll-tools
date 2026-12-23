@@ -1,5 +1,11 @@
 # Herculaneum Scroll Tools
 
+<p align="center">
+  <a href="https://github.com/DarthCeltic/argus">
+    <img src="https://raw.githubusercontent.com/DarthCeltic/argus/405eef9feb56535a06a0e986165bb9d2803b4042/argus/ui/public/brand/argus-logo-primary.png" alt="ARGUS logo" width="440">
+  </a>
+</p>
+
 Four open-source utilities for the Vesuvius Challenge, built to attack problems the
 current pipeline does not address directly:
 
